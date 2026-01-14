@@ -1,5 +1,6 @@
 {
   "name": "BunkWise - Attendance & Fine Optimizer",
-  "description": "A smart attendance tracker that helps students optimize their bunks to avoid heavy fines and save pocket money using Gemini AI insights.",
-  "requestFramePermissions": []
+  "description": "A smart attendance tracker hosted on bunkwise.qwicit.com that helps students optimize their bunks to avoid heavy fines and save pocket money using Gemini AI insights.",
+  "requestFramePermissions": [],
+  "homepage": "https://bunkwise.qwicit.com"
 }

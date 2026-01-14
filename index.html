@@ -1,18 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BunkWise - Optimize Your Bunks</title>
+    <title>BunkWise — Attendance Strategy & Fine Optimizer</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="BunkWise — Attendance Strategy & Fine Optimizer" />
+    <meta name="description" content="Optimize your bunks, avoid heavy college fines, and manage your pocket money with AI-powered attendance tracking on bunkwise.qwicit.com" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bunkwise.qwicit.com/" />
+    <meta property="og:title" content="BunkWise — Attendance Strategy & Fine Optimizer" />
+    <meta property="og:description" content="Master your attendance. Track lectures, predict fines, and get AI bunking advice." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1523050335392-9bef867a0578?auto=format&fit=crop&q=80&w=1200" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://bunkwise.qwicit.com/" />
+    <meta property="twitter:title" content="BunkWise — Attendance Strategy & Fine Optimizer" />
+    <meta property="twitter:description" content="Optimize your bunks and save pocket money with BunkWise." />
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-      body {
-        font-family: 'Inter', sans-serif;
-        background-color: #f8fafc;
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+      
+      :root {
+        --apple-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       }
+
+      body {
+        font-family: 'Inter', var(--apple-font);
+        background-color: #fafafa;
+        -webkit-font-smoothing: antialiased;
+      }
+
       .custom-scrollbar::-webkit-scrollbar {
         width: 4px;
       }
@@ -22,6 +46,52 @@
       .custom-scrollbar::-webkit-scrollbar-thumb {
         background: #e2e8f0;
         border-radius: 10px;
+      }
+
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-4px); }
+        75% { transform: translateX(4px); }
+      }
+      .animate-shake {
+        animation: shake 0.4s ease-in-out;
+      }
+
+      /* Print Optimization for PDF Export */
+      @media print {
+        header, footer, nav, button.no-print, .no-print {
+          display: none !important;
+        }
+        body {
+          background-color: white !important;
+        }
+        .max-w-4xl {
+          max-width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        .bg-white {
+          box-shadow: none !important;
+          border: none !important;
+        }
+        .rounded-\[3rem\], .rounded-\[2\.5rem\], .rounded-2xl {
+          border-radius: 1rem !important;
+          border: 1px solid #e2e8f0 !important;
+        }
+        .print-only {
+          display: block !important;
+        }
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+        @page {
+          margin: 2cm;
+          size: A4;
+        }
+      }
+      .print-only {
+        display: none;
       }
     </style>
   <script type="importmap">
@@ -39,5 +109,6 @@
 </head>
   <body>
     <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
   </body>
 </html>
